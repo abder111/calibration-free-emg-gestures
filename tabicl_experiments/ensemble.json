@@ -1,0 +1,14 @@
+{
+  "robuste": {
+    "near": {"s5": 0.55, "spatial": 0.20, "emg_rank": 0.14, "imu_rank": 0.11},
+    "far": {"s5": 0.20, "spatial": 0.12, "emg_rank": 0.10, "imu_rank": 0.44, "imu_raw": 0.10, "stable_joint": 0.04},
+    "arithmetic": 0.35,
+    "gate": [1.8, 6.6]
+  },
+  "reference": {
+    "near": {"s5": 1.0}
+  },
+  "single_window": {
+    "near": {"motion_live": 1.0}
+  }
+}

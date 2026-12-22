@@ -1,0 +1,102 @@
+{
+  "tabicl_inertial": {
+    "near": {
+      "s5": 0.4059000000000001,
+      "spatial": 0.08610000000000002,
+      "emg_rank": 0.10332000000000004,
+      "imu_rank": 0.08118000000000002,
+      "tab_all": 0.08200000000000002,
+      "imu_raw": 0.0615,
+      "tab_pooled": 0.18
+    },
+    "far": {
+      "s5": 0.07812,
+      "spatial": 0.046872,
+      "emg_rank": 0.03906,
+      "imu_rank": 0.171864,
+      "imu_raw": 0.10106,
+      "stable_joint": 0.015623999999999997,
+      "tab_all": 0.16740000000000002,
+      "tab_inertial": 0.38
+    },
+    "arithmetic": 0.35,
+    "gate": [
+      1.8,
+      6.6
+    ],
+    "pair_specialists": {
+      "weights": {
+        "3,5": 0.35,
+        "0,3": 0.2
+      }
+    }
+  },
+  "tabicl_transport": {
+    "near": {
+      "s5": 0.49500000000000005,
+      "spatial": 0.10500000000000002,
+      "emg_rank": 0.12600000000000003,
+      "imu_rank": 0.099,
+      "tab_all": 0.1,
+      "imu_raw": 0.075
+    },
+    "far": {
+      "s5": 0.0562464,
+      "spatial": 0.03374784000000001,
+      "emg_rank": 0.0281232,
+      "imu_rank": 0.12374208,
+      "imu_raw": 0.0727632,
+      "stable_joint": 0.011249279999999999,
+      "tab_all": 0.12052800000000001,
+      "dynamics_imu": 0.1116,
+      "tab_inertial": 0.342,
+      "transport_joint": 0.1
+    },
+    "arithmetic": 0.35,
+    "gate": [
+      1.8,
+      6.6
+    ],
+    "pair_specialists": {
+      "weights": {
+        "3,5": 0.35,
+        "0,3": 0.2
+      }
+    },
+    "linear_additions": {
+      "tab_matched": 0.2
+    }
+  },
+  "tabicl_prototypes": {
+    "near": {
+      "s5": 0.4059000000000001,
+      "spatial": 0.08610000000000002,
+      "emg_rank": 0.10332000000000004,
+      "imu_rank": 0.08118000000000002,
+      "tab_all": 0.08200000000000002,
+      "imu_raw": 0.0615,
+      "tab_prototypes": 0.18
+    },
+    "far": {
+      "s5": 0.07812,
+      "spatial": 0.046872,
+      "emg_rank": 0.03906,
+      "imu_rank": 0.171864,
+      "imu_raw": 0.10106,
+      "stable_joint": 0.015623999999999997,
+      "tab_all": 0.16740000000000002,
+      "tab_inertial": 0.38
+    },
+    "arithmetic": 0.35,
+    "gate": [
+      1.8,
+      6.6
+    ],
+    "pair_specialists": {
+      "weights": {
+        "3,5": 0.35,
+        "0,3": 0.2
+      }
+    }
+  }
+}

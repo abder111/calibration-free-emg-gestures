@@ -1,0 +1,73 @@
+{
+  "tabicl_temporal_transport": {
+    "near": {
+      "s5": 0.42075,
+      "spatial": 0.08925000000000002,
+      "emg_rank": 0.10710000000000001,
+      "imu_rank": 0.08415,
+      "tab_all": 0.085,
+      "imu_raw": 0.06375,
+      "learned_motion": 0.15
+    },
+    "far": {
+      "s5": 0.0562464,
+      "spatial": 0.03374784000000001,
+      "emg_rank": 0.0281232,
+      "imu_rank": 0.12374208,
+      "imu_raw": 0.0727632,
+      "stable_joint": 0.011249279999999999,
+      "tab_all": 0.12052800000000001,
+      "dynamics_imu": 0.1116,
+      "tab_inertial": 0.342,
+      "transport_joint": 0.1
+    },
+    "arithmetic": 0.35,
+    "gate": [
+      1.8,
+      6.6
+    ],
+    "pair_specialists": {
+      "weights": {
+        "3,5": 0.35,
+        "0,3": 0.2
+      }
+    },
+    "linear_additions": {
+      "tab_matched": 0.2
+    }
+  },
+  "tabicl_temporal_prototypes": {
+    "near": {
+      "s5": 0.34501500000000007,
+      "spatial": 0.07318500000000001,
+      "emg_rank": 0.08782200000000003,
+      "imu_rank": 0.06900300000000001,
+      "tab_all": 0.06970000000000001,
+      "imu_raw": 0.052274999999999995,
+      "tab_pooled": 0.153,
+      "learned_motion_prototypes": 0.15
+    },
+    "far": {
+      "s5": 0.07108919999999999,
+      "spatial": 0.04265352,
+      "emg_rank": 0.035544599999999996,
+      "imu_rank": 0.15639624,
+      "imu_raw": 0.0919646,
+      "stable_joint": 0.014217839999999997,
+      "tab_all": 0.15233400000000002,
+      "tab_inertial": 0.3458,
+      "learned_motion_prototypes": 0.09
+    },
+    "arithmetic": 0.35,
+    "gate": [
+      1.8,
+      6.6
+    ],
+    "pair_specialists": {
+      "weights": {
+        "3,5": 0.35,
+        "0,3": 0.2
+      }
+    }
+  }
+}
