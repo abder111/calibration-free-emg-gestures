@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+pyarrow
+scikit-learn
+openpyxl
+python-calamine

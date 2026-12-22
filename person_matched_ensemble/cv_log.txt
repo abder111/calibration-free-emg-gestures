@@ -1,0 +1,29 @@
+session  1 matched [12] -> macro-F1 0.871
+session  2 matched [27, 28] -> macro-F1 0.910
+session  3 matched [20, 21, 4] -> macro-F1 0.951
+session  4 matched [21, 20, 3] -> macro-F1 0.829
+session  5 matched [14, 6, 25, 8, 1, 21, 20, 3, 17] -> macro-F1 0.489
+session  6 matched [25] -> macro-F1 0.846
+session  7 matched [19, 26, 17, 18] -> macro-F1 0.943
+session  8 matched [14, 20, 3, 21, 6, 5, 25, 19, 17, 7, 4, 26] -> macro-F1 0.575
+session  9 matched [13] -> macro-F1 0.550
+session 10 matched [24, 23, 15, 11, 22] -> macro-F1 0.724
+session 11 matched [23, 15, 24, 10, 22, 16] -> macro-F1 0.528
+session 12 matched [1] -> macro-F1 0.822
+session 13 matched [9] -> macro-F1 0.480
+session 14 matched [1, 5, 12, 8] -> macro-F1 0.768
+session 15 matched [24, 23, 11, 10, 22, 16] -> macro-F1 0.806
+session 16 matched [24, 10, 15, 23, 22, 11] -> macro-F1 0.445
+session 17 matched [26, 19, 7, 18] -> macro-F1 0.915
+session 18 matched [26, 17, 19, 7] -> macro-F1 1.000
+session 19 matched [7, 26, 17] -> macro-F1 0.970
+session 20 matched [3, 21, 4] -> macro-F1 0.956
+session 21 matched [4, 20, 3] -> macro-F1 0.918
+session 22 matched [23, 24, 15, 10, 11, 16] -> macro-F1 0.518
+session 23 matched [24, 10, 15, 11, 22] -> macro-F1 0.838
+session 24 matched [10, 23, 15, 11, 22, 16] -> macro-F1 0.581
+session 25 matched [6] -> macro-F1 0.875
+session 26 matched [19, 17, 7, 18] -> macro-F1 0.970
+session 27 matched [2, 28] -> macro-F1 0.891
+session 28 matched [2, 27] -> macro-F1 0.801
+CV argmax macro-F1: global 0.797 | per-recording all28 0.778 | multi-session people 0.835 | test-people 0.808 [142s]
