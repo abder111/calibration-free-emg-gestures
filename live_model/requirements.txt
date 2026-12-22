@@ -1,0 +1,9 @@
+# inference (predict.py)
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+joblib==1.6.0
+# training / reading the competition files (train.py, run_test_windows.py)
+pyarrow==26.0.1
+openpyxl
